@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>trotsky-lean-bristol</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f7f5f0;
+      color: #1c1915;
+      font: 1.05rem/1.55 Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    }
+    main {
+      max-width: 38rem;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+    h1 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      line-height: 1.25;
+      margin: 0 0 0.75rem;
+    }
+    .author {
+      margin: 0 0 1.5rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 2rem 0 0.5rem;
+    }
+    p {
+      margin: 0 0 1rem;
+    }
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.2rem;
+    }
+    li {
+      margin: 0.25rem 0;
+    }
+    a {
+      color: #1c1915;
+    }
+    code {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.92em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>trotsky-lean-bristol</h1>
+    <p class="author">Leon Trotsky likeness (2 of Wands · Dominion), Drew Arrowood's house.</p>
+    <p>This package proves that the prosecution's inference from a 1932 meeting between Holtzman and Sedov at the Hotel Bristol to Holtzman being an agent is a valid syllogism, that those premises plus the hypothesis that the Bristol did not exist in 1932 are inconsistent, and that a term equals itself while a quantity that depends on time need not take the same value at two times.</p>
+    <p>The certificate checks the steps of those proofs; it does not check the definitions, the premises, or the historical data, and it does not show that the trial testimony was false — that comes from the Dewey Commission's evidence, which enters here only as a hypothesis.</p>
+    <h2>Background</h2>
+    <p>Paraphrase only. At the first Moscow trial in August 1936, the defendant E. S. Holtzman testified that in 1932 he met Leon Sedov at the Hotel Bristol in Copenhagen and was taken to Trotsky. The prosecution argued that such a meeting made him an agent of a Trotskyist terrorist center. The Dewey Commission, whose findings were published as <em>Not Guilty</em> in 1938, found that the Hotel Bristol in Copenhagen had been demolished in 1917, and that Sedov was not in Copenhagen then.</p>
+    <h2>Sources</h2>
+    <ul>
+      <li>The first Moscow trial (August 1936).</li>
+      <li><em>The Case of Leon Trotsky</em> (1937).</li>
+      <li><em>Not Guilty</em> (1938).</li>
+      <li>Trotsky, "The ABC of Materialist Dialectics" (December 1939).</li>
+    </ul>
+    <p>Proofs are in <code>Trotsky/Copenhagen.lean</code> and <code>Trotsky/Identity.lean</code>. The toolchain is pinned in <code>lean-toolchain</code>. <code>lake build</code> checks the proofs. <code>AXIOMS.md</code> is the output of <code>#print axioms</code> on each main theorem.</p>
+    <p>Source: <a href="https://github.com/drewarrowood/trotsky-lean-bristol">drewarrowood/trotsky-lean-bristol</a>.</p>
+  </main>
+</body>
+</html>

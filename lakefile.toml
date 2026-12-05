@@ -1,0 +1,6 @@
+name = "trotsky"
+version = "0.1.0"
+defaultTargets = ["Trotsky"]
+
+[[lean_lib]]
+name = "Trotsky"

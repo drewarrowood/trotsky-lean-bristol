@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: lake build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Reject sorry and global axioms
+        run: |
+          set -euo pipefail
+          if grep -RIn --include='*.lean' --exclude-dir=.lake -E '(^|[^[:alnum:]_])sorry([^[:alnum:]_]|$)' .; then
+            echo "Found sorry in a Lean file."
+            exit 1
+          fi
+          if grep -RIn --include='*.lean' --exclude-dir=.lake -E '^[[:space:]]*axiom[[:space:]]' .; then
+            echo "Found a global axiom declaration."
+            exit 1
+          fi
+
+      - name: Build
+        uses: leanprover/lean-action@v1
